@@ -4,7 +4,7 @@
 
 Access the deployed application here:
 
-[Click here to open the Breast Cancer Prediction System](YOUR-APP-LINK)
+[Click here to open the Breast Cancer Prediction System](https://alekhya-breast-cancer-prediction.streamlit.app/)
 
 ## 🛠️ Technologies Used
 - Python
